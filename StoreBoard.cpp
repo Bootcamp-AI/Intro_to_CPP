@@ -59,6 +59,6 @@ void PrintBoard(const vector<vector<State>> board) {
 }
 
 int main() {
-  auto board = ReadBoardFile("1.board");
-  PrintBoard(board);
+    // TODO: MISSING reading the board file (by calling ReadBoardFile)
+    // TODO: MISSING printing the board (by calling PrintBoard)
 }
