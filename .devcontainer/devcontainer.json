@@ -11,7 +11,7 @@
         },
         "codespaces": {
             "openFiles": [
-                "read_board_file.cpp"
+                "parse_lines_from_a_file.cpp"
             ]
         }
     },
