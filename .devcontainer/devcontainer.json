@@ -11,7 +11,7 @@
         },
         "codespaces": {
             "openFiles": [
-                "file.cpp"
+                "read_board_file.cpp"
             ]
         }
     },
