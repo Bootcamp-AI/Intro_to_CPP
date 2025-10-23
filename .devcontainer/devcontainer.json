@@ -11,7 +11,7 @@
         },
         "codespaces": {
             "openFiles": [
-                "parse_lines_from_a_file.cpp"
+                "use_PaseLine_function.cpp"
             ]
         }
     },
